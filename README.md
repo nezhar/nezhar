@@ -21,7 +21,7 @@ I contribute to open source and write about software, AI, and infrastructure at 
 
 | Repository | Description | Stars |
 |------------|-------------|-------|
-| [vibepod-cli](https://github.com/vibepod/vibepod-cli) | The main CLI | ★ 199 |
+| [vibepod-cli](https://github.com/vibepod/vibepod-cli) | The main CLI | ★ 202 |
 | [vibepod-proxy](https://github.com/vibepod/vibepod-proxy) | Traffic capture & logging | ★ 1 |
 | [vibepod-datasette](https://github.com/vibepod/vibepod-datasette) | Analytics dashboard | ★ 3 |
 | [vibepod-agents](https://github.com/vibepod/vibepod-agents) | Agent definitions | ★ 3 |
@@ -42,14 +42,14 @@ I contribute to open source and write about software, AI, and infrastructure at 
 | Repository | Description | Stars |
 |------------|-------------|-------|
 | [wordpress-docker-compose](https://github.com/nezhar/wordpress-docker-compose) | Easy WordPress development with Docker | ★ 2,035 |
-| [jupyter-docker-compose](https://github.com/nezhar/jupyter-docker-compose) | Easy Jupyter development with Docker | ★ 72 |
-| [claude-container](https://github.com/nezhar/claude-container) | Container workflow for Claude Code | ★ 174 |
+| [jupyter-docker-compose](https://github.com/nezhar/jupyter-docker-compose) | Easy Jupyter development with Docker | ★ 73 |
+| [claude-container](https://github.com/nezhar/claude-container) | Container workflow for Claude Code | ★ 173 |
 
 **Django & API Tooling**
 
 | Repository | Description | Stars |
 |------------|-------------|-------|
-| [django-rest-passwordreset](https://github.com/anexia-it/django-rest-passwordreset) | Configurable password reset for Django REST Framework | ★ 437 |
+| [django-rest-passwordreset](https://github.com/anexia-it/django-rest-passwordreset) | Configurable password reset for Django REST Framework | ★ 436 |
 | [django-request-cache](https://github.com/anexia/django-request-cache) | Per-request cache scoped to the request/response cycle | ★ 29 |
 | [updatable](https://github.com/nezhar/updatable) | Identifies outdated packages in Python environments | ★ 24 |
 | [drf-multitokenauth](https://github.com/anexia/drf-multitokenauth) | Multiple auth tokens per user for Django REST Framework | ★ 13 |
